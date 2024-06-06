@@ -4,6 +4,7 @@
   "scripts": {
     "mjml": "mjml",
     "compile": "mjml ./templates/*.mjml -o ./dist/"
+  },
   "dependencies": {
     "mjml": "^4.15.3"
   }
