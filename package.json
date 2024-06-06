@@ -1,0 +1,10 @@
+{
+  "name": "email-builder",
+  "version": "0.0.1",
+  "scripts": {
+    "mjml": "mjml",
+    "compile": "mjml ./templates/*.mjml -o ./dist/"
+  "dependencies": {
+    "mjml": "^4.15.3"
+  }
+}
