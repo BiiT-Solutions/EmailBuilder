@@ -16,7 +16,7 @@
         <mj-spacer height="32px"></mj-spacer>
         <mj-text font-size="18px" color="#000" padding=0 font-weight="700" line-height="20px">EMAIL:SUBTITLE</mj-text>
         <mj-spacer height="8px"></mj-spacer>
-        <mj-text font-size="14px" color="#000" padding=0 line-height="18px">EMAIL:BODY</mj-text>
+        <mj-text font-size="14px" color="#000" padding=0 line-height="18px">EMAIL:PARAGRAPH_1</mj-text>
         <mj-spacer height="40px"></mj-spacer>
         </mj-column>
       <mj-column>

@@ -16,7 +16,7 @@
         <mj-spacer height="32px"></mj-spacer>
         <mj-text font-size="18px" color="#000" padding=0 font-weight="700" line-height="20px">EMAIL:SUBTITLE</mj-text>
         <mj-spacer height="8px"></mj-spacer>
-        <mj-text font-size="14px" color="#000" padding=0 line-height="18px">EMAIL:BODY</mj-text>
+        <mj-text font-size="14px" color="#000" padding=0 line-height="18px">EMAIL:PARAGRAPH_1</mj-text>
         <mj-spacer height="40px"></mj-spacer>
         <mj-button font-size="14px" text-transform="uppercase" font-weight="700" border-radius=0 inner-padding="10px 24px" background-color="#F20D5E" padding=0 href="EMAIL:LINK">EMAIL:BUTTON</mj-button>
         <mj-spacer height="40px"></mj-spacer>
@@ -33,7 +33,7 @@
   <mj-section background-color="#ededed" padding="0 32px 32px 32px">
     <mj-column>
       <mj-spacer height="36px"></mj-spacer>
-      <mj-text font-size="14px" color="#000" padding=0 line-height="18px">EMAIL:BODY2</mj-text>
+      <mj-text font-size="14px" color="#000" padding=0 line-height="18px">EMAIL:PARAGRAPH_2</mj-text>
       <mj-spacer height="72px"></mj-spacer>
       <mj-text font-size="14px" color="#000" padding=0 line-height="18px">EMAIL:FOOTER</mj-text>
       <mj-spacer height="32px"></mj-spacer>
